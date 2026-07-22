@@ -1,0 +1,12 @@
+import random
+caracter = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+comprimento = int(input("Digite a quantidade de caracteres que terá a sua senha: "))
+
+senhas = ""
+
+for x in range(comprimento):
+    senhas += random.choice(caracter)
+    
+print(senhas)
+
